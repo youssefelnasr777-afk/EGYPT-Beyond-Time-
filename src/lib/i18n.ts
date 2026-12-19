@@ -90,7 +90,7 @@ const ar = {
   },
   gallery: { title: 'معرض الصور', lead: 'مصر بعدسات المصورين: الحضارة والمعالم والطبيعة والثقافة ومصر الحديثة.', cats: { ancient: 'الحضارة القديمة', landmarks: 'المعالم', nature: 'الطبيعة', culture: 'الثقافة', modern: 'مصر الحديثة' }, of: 'من' },
   sources: { title: 'المصادر وحقوق الصور', lead: 'نعتمد على مصادر موثوقة، وجميع الصور مرخصة للاستخدام الحر مع ذكر أصحابها.', images: 'حقوق الصور', imagesNote: 'الصور من ويكيميديا كومنز وفق التراخيص المذكورة لكل صورة.', content: 'مصادر المحتوى', author: 'المصور', license: 'الترخيص' },
-  footer: { about: 'مشروع تفاعلي ثنائي اللغة عن حضارة مصر وتاريخها وثقافتها وسياحتها، أُعد للمشاركة في مسابقة السفارة المصرية بجدة.', explore: 'استكشف', plan: 'خطط', rights: 'جميع الصور مرخّصة للاستخدام الحر — راجع صفحة المصادر.', made: 'صُنع بحب لمصر' },
+  footer: { about: 'مشروع تفاعلي ثنائي اللغة عن حضارة مصر وتاريخها وثقافتها وسياحتها، أُعد للمشاركة في مسابقة السفارة المصرية بجدة.', explore: 'استكشف', plan: 'خطط', rights: 'جميع الصور مرخّصة للاستخدام الحر — راجع صفحة المصادر.', made: 'صُنع بحب لمصر', byLabel: 'إعداد وتصميم', author: 'يوسف حسن' },
   splash: { choose: 'اختر لغتك', ar: 'العربية', en: 'English', remember: 'سنتذكر اختيارك، ويمكنك تغييره في أي وقت.' },
 };
 
@@ -174,7 +174,7 @@ const en: Dict = {
   },
   gallery: { title: 'Photo Gallery', lead: 'Egypt through photographers’ lenses: civilization, landmarks, nature, culture and modern Egypt.', cats: { ancient: 'Ancient civilization', landmarks: 'Landmarks', nature: 'Nature', culture: 'Culture', modern: 'Modern Egypt' }, of: 'of' },
   sources: { title: 'Sources & Image Credits', lead: 'We rely on trustworthy sources, and every image is freely licensed and credited to its author.', images: 'Image credits', imagesNote: 'Photos from Wikimedia Commons under the license listed for each image.', content: 'Content sources', author: 'Author', license: 'License' },
-  footer: { about: 'A bilingual interactive project on Egypt’s civilization, history, culture and tourism, created for the Egyptian Embassy in Jeddah competition.', explore: 'Explore', plan: 'Plan', rights: 'All images are freely licensed — see the Sources page.', made: 'Made with love for Egypt' },
+  footer: { about: 'A bilingual interactive project on Egypt’s civilization, history, culture and tourism, created for the Egyptian Embassy in Jeddah competition.', explore: 'Explore', plan: 'Plan', rights: 'All images are freely licensed — see the Sources page.', made: 'Made with love for Egypt', byLabel: 'Designed & developed by', author: 'Youssef Hasan' },
   splash: { choose: 'Choose your language', ar: 'العربية', en: 'English', remember: 'We’ll remember your choice; you can change it anytime.' },
 };
 

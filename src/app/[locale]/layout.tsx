@@ -33,6 +33,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     metadataBase: new URL(SITE_URL),
     title: { default: `${t.brand} | ${t.tagline}`, template: `%s | ${t.brand}` },
     description: t.home.intro,
+    authors: [{ name: t.footer.author }],
+    creator: t.footer.author,
     icons: { icon: '/icon.svg' },
     manifest: '/manifest.webmanifest',
   };

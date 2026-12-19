@@ -31,7 +31,10 @@ export function Footer({ locale, t }: { locale: Locale; t: Dictionary }) {
         </nav>
       </div>
       <div className="wrap relative flex flex-col gap-2 border-t border-gold/10 py-5 text-xs text-papyrus/55 sm:flex-row sm:items-center sm:justify-between">
-        <p>© {new Date().getFullYear()} EGYPT – Beyond Time · {t.footer.made}</p>
+        <div className="grid gap-1">
+          <p>© {new Date().getFullYear()} EGYPT – Beyond Time · {t.footer.made}</p>
+          <p className="text-sm text-papyrus/80">{t.footer.byLabel}: <span className="font-semibold text-gold-light">{t.footer.author}</span></p>
+        </div>
         <p><Link href={`${b}/sources`} className="hover:text-gold-light">{t.footer.rights}</Link></p>
       </div>
     </footer>
