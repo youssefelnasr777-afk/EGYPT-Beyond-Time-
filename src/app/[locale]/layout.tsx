@@ -17,6 +17,7 @@ import { SITE_URL } from '@/lib/seo';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { EgyBotWidget } from '@/components/EgyBotWidget';
+import { Analytics } from '@vercel/analytics/next';
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));
@@ -48,6 +49,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
         <main id="main">{children}</main>
         <Footer locale={locale} t={t} />
         <EgyBotWidget locale={locale} t={t} />
+        <Analytics />
       </body>
     </html>
   );

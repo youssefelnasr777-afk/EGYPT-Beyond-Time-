@@ -6,6 +6,7 @@ import '@fontsource/cinzel/700.css';
 import '@fontsource/inter/400.css';
 import '../globals.css';
 import { SITE_URL } from '@/lib/seo';
+import { Analytics } from '@vercel/analytics/next';
 
 export const viewport: Viewport = { themeColor: '#08112a', width: 'device-width', initialScale: 1 };
 export const metadata: Metadata = {
@@ -19,7 +20,10 @@ export const metadata: Metadata = {
 export default function SplashLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ar" dir="rtl">
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
