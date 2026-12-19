@@ -1,0 +1,1 @@
+{ "name": "EGYPT – Beyond Time", "short_name": "Egypt", "start_url": "/", "display": "standalone", "background_color": "#08112a", "theme_color": "#08112a", "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
